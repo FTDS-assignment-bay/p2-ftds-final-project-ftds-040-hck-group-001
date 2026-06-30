@@ -1,0 +1,10 @@
+streamlit
+numpy
+Pillow
+requests
+gdown
+pandas
+matplotlib
+altair
+sqlalchemy
+psycopg2-binary
